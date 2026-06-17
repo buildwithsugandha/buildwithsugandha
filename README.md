@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Sugandha Vashishtha 👋
 
-<!--
-**buildwithsugandha/buildwithsugandha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+☁️ Cloud & Site Reliability Engineer with 9+ years of IT experience and 4+ years in Cloud Operations and SRE.
 
-Here are some ideas to get you started:
+## 🚀 Certifications
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Cloud Practitioner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+## 💻 Tech Stack
+- AWS (EC2, Lambda, IAM, Session Manager)
+- Microsoft Azure
+- Linux & Windows Administration
+- SQL & KQL
+- Python Fundamentals
+- Docker & GitHub
+- CI/CD Pipelines
+- Dynatrace, Hawkeye, Jarvis, Microsoft ICM
+
+## 🌱 Currently Learning
+- AWS Solutions Architecture
+- DevOps & Platform Engineering
+- AI for Cloud and SRE
+- MCA at Manipal University Jaipur
+
+## 🎯 Interests
+- Cloud Architecture
+- Site Reliability Engineering
+- Infrastructure Automation
+- Open Source
+- Security & Vulnerability Management
+
+## 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/sugandha-vashishtha
+
+
 - ⚡ Fun fact: ...
 -->
