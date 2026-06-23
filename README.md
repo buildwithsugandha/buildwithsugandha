@@ -31,22 +31,33 @@
 
 ## 👋 About Me
 
-```yaml
-Name        : Sugandha Vashishtha
-Role        : Cloud & Site Reliability Engineer
-Location    : Noida / Ghaziabad, India 🇮🇳
-Experience  : 9+ Years in IT | 4+ Years in Cloud & SRE
-Certifications:
-  - AWS Certified Solutions Architect – Associate (May 2026)
-  - AWS Certified Cloud Practitioner (June 2025)
-Focus Areas : Azure | AWS | SRE | DevOps | Hybrid Cloud | Automation
-Currently   : Software Engineer (Cloud Infra) at Tech Mahindra → AT&T Bastion Project
-Education   :
-  - MCA — Manipal University Jaipur (2026–2028, Pursuing)
-  - BCA — Manipal University Jaipur (2022–2025)
-```
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="coding gif"/>
 
-> 🎯 *"I build resilient cloud infrastructure, own production reliability, and automate everything I can — from incident response to infrastructure provisioning."*
+Hi there! I'm **Sugandha Vashishtha** — a Cloud & Site Reliability Engineer with **9+ years in IT** and **4+ years** specializing in cloud operations, production reliability, and hybrid infrastructure.
+
+🏢 Currently working as a **Software Engineer (Cloud Infrastructure)** at **Tech Mahindra**, driving the **AT&T Bastion** project on Microsoft Azure + AWS.
+
+🔐 I've served as **DRI (Designated Response Individual)** on a Microsoft SRE team — owning end-to-end production reliability, incident response, SLA/SLO accountability, and root cause analysis across **Microsoft Nebula** cloud infrastructure at scale.
+
+☁️ My expertise spans **Azure Bastion**, **AWS EC2**, **hybrid cloud connectivity**, **SAST/DAST security**, **KQL telemetry**, **Dynatrace APM**, and **infrastructure automation** — with a strong drive toward DevOps, Kubernetes, and platform engineering.
+
+<br clear="right"/>
+
+<div align="center">
+
+| 🌍 Location | 💼 Experience | 🎓 Education |
+|:---:|:---:|:---:|
+| Noida / Remote, India 🇮🇳 | 9+ Years IT · 4+ Years Cloud & SRE | MCA (Pursuing) · BCA · Manipal University |
+
+| 🏅 Certification | 🏅 Certification | 🎯 Goal |
+|:---:|:---:|:---:|
+| AWS Solutions Architect – Associate ✅ | AWS Cloud Practitioner ✅ | Senior Cloud DevOps / SRE Engineer |
+
+</div>
+
+<br/>
+
+> 💬 *"I build resilient cloud infrastructure, own production reliability, and automate everything I can — from incident response to infrastructure provisioning."*
 
 ---
 
@@ -185,29 +196,120 @@ Education   :
 
 ## 💼 Work Experience
 
-```
-📌 Software Engineer – Cloud Infrastructure Engineer     │ Tech Mahindra │ Jul 2025 – Present
-   Project: AT&T Bastion (Microsoft Azure + AWS)        │ Noida, India
-   ├─ Azure Bastion architecture for hybrid enterprise environments
-   ├─ Managed Azure subscriptions, VNets, IAM, shared image galleries
-   ├─ Troubleshot Azure-to-on-premises connectivity (Bastion, LBs, VMs, Proxy)
-   └─ Leveraged GitHub Copilot for infrastructure code fixes
+### 🟢 Current Role
 
-📌 Software Engineer – Quality Analyst                  │ Tech Mahindra │ Aug 2024 – Jun 2025
-   Project: Tracfone–Verizon Vulnerability Remediation  │ Noida, India
-   ├─ SAST & DAST scans across 126 AWS-hosted applications
-   ├─ OS patching with pre/post-validation checkpoints
-   ├─ AWS EC2 access via Session Manager; snapshot & rollback management
-   └─ Vulnerability remediation aligned with compliance frameworks
+<table>
+<tr>
+<td width="70px" align="center">☁️</td>
+<td>
 
-📌 Software Engineer – Site Reliability Engineer        │ Tech Mahindra │ Jul 2022 – Jul 2024
-   Project: Microsoft Nebula Score Cloud               │ Noida, India
-   ├─ DRI on Agile SRE team — SLA/SLO ownership & incident response
-   ├─ Production monitoring via Dynatrace, Hawkeye, Jarvis, Microsoft ICM
-   ├─ KQL-driven telemetry investigation and RCA for production incidents
-   ├─ Microsoft Nebula: offline nodes, RAID, WDS, reimaging, fabric creation
-   └─ Managed Cloudman billing, OS patching, and Fabric Manager operations
-```
+**Software Engineer — Cloud Infrastructure Engineer**
+**Tech Mahindra** &nbsp;|&nbsp; 📍 Noida, India &nbsp;|&nbsp; 🗓️ Jul 2025 – Present
+*Project: AT&T Bastion (Microsoft Azure + AWS)*
+
+- Designed and managed secure Microsoft Azure infrastructure for enterprise workloads; architected **Azure Bastion** for secure remote access across hybrid cloud environments
+- Administered **Azure subscriptions, resource groups, virtual networks, IAM**, and shared image galleries across Windows and Linux platforms
+- Configured **HTTP proxy solutions** for traffic and security management; troubleshot Azure-to-on-premises connectivity across Bastion, Load Balancers, VMs, and proxy layers
+- Monitored infrastructure health through metrics, logs, and operational health checks to maintain high availability and **SLA compliance**; used **GitHub Copilot** to accelerate code-related fixes
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🔵 Previous Roles
+
+<table>
+<tr>
+<td width="70px" align="center">🛡️</td>
+<td>
+
+**Software Engineer — Quality Analyst (Security & Vulnerability)**
+**Tech Mahindra** &nbsp;|&nbsp; 📍 Noida, India &nbsp;|&nbsp; 🗓️ Aug 2024 – Jun 2025
+*Project: Tracfone–Verizon Vulnerability Remediation (Amazon Web Services)*
+
+- Performed **SAST & DAST** scans across **126 applications** to identify security vulnerabilities; tracked findings through remediation aligned with compliance requirements
+- Conducted systematic **vulnerability assessment and remediation** of OS-level risks across AWS-hosted servers
+- Executed **OS patching** with Change Management protocols, pre-patching and post-patching validation checkpoints to ensure minimal downtime
+- Accessed **AWS EC2** instances via **AWS Session Manager**; managed server **snapshots and rollback strategy** for risk mitigation and business continuity
+
+</td>
+</tr>
+<tr><td colspan="2"><br/></td></tr>
+<tr>
+<td width="70px" align="center">🔴</td>
+<td>
+
+**Software Engineer — Site Reliability Engineer (DRI)**
+**Tech Mahindra** &nbsp;|&nbsp; 📍 Noida, India &nbsp;|&nbsp; 🗓️ Jul 2022 – Jul 2024
+*Project: Microsoft Nebula Score Cloud*
+
+- Served as **Designated Response Individual (DRI)** on an Agile SRE team — owned service availability, incident response, and **SLA/SLO accountability** end-to-end
+- Monitored production services using **Dynatrace, Hawkeye, Jarvis, and Microsoft ICM**; led root cause analyses (RCA) and daily spike-management calls
+- Used **KQL (Kusto Query Language)** extensively to query telemetry, investigate production issues, and tune alert detection for proactive monitoring
+- Managed **Microsoft Nebula** architecture: offline nodes, storage tier services, hardware failures, host upgrades, reimaging, **RAID configuration, WDS, fabric creation, and DHCP scoping**
+- Oversaw Cloudman billing, OS patching, OS upgrades, infrastructure monitoring, and Fabric Manager operations
+
+</td>
+</tr>
+<tr><td colspan="2"><br/></td></tr>
+<tr>
+<td width="70px" align="center">🌐</td>
+<td>
+
+**Network Support Engineer**
+**Tech Mahindra** &nbsp;|&nbsp; 📍 Noida, India &nbsp;|&nbsp; 🗓️ Dec 2021 – May 2022
+*Project: Netgear (US · UK · Australia · Canada)*
+
+- Resolved router, modem, and network connectivity issues for enterprise end-customers via voice support across 4 international markets
+- Configured and installed **wireless controllers, routers, and switches**; performed routing/switching platform troubleshooting
+
+</td>
+</tr>
+<tr><td colspan="2"><br/></td></tr>
+<tr>
+<td width="70px" align="center">📞</td>
+<td>
+
+**Technical Support Associate**
+**Xavient Digital Software Solutions** &nbsp;|&nbsp; 📍 Noida, India &nbsp;|&nbsp; 🗓️ Aug 2019 – Mar 2021
+*Project: TELUS Communications, Canada*
+
+- Provided technical support through root cause analysis, support documentation, and resolution for a major Canadian telecom
+- Ensured compliance with company policies and data security standards across customer-facing operations
+
+</td>
+</tr>
+<tr><td colspan="2"><br/></td></tr>
+<tr>
+<td width="70px" align="center">💻</td>
+<td>
+
+**Technical Support Executive**
+**HI3 Technologies Pvt. Ltd.** &nbsp;|&nbsp; 📍 Gurugram, India &nbsp;|&nbsp; 🗓️ Jan 2018 – Jun 2019
+*Project: Hewlett Packard, India*
+
+- Troubleshot Windows 8, 8.1, and 10 issues for end users via email and phone; supported high-volume rollout queues under deadline pressure
+- Conducted desktop and laptop hardware/software troubleshooting for HP enterprise clients
+
+</td>
+</tr>
+<tr><td colspan="2"><br/></td></tr>
+<tr>
+<td width="70px" align="center">🎧</td>
+<td>
+
+**Customer Service Representative**
+**Convergys India Pvt. Ltd.** &nbsp;|&nbsp; 📍 Gurugram, India &nbsp;|&nbsp; 🗓️ May 2016 – Oct 2017
+*Project: AT&T, Dallas, Texas, United States*
+
+- Delivered multi-channel customer support (phone, email, chat) for AT&T US; resolved billing and service issues
+- Strengthened client relationships and drove customer satisfaction scores across the support team
+
+</td>
+</tr>
+</table>
 
 ---
 
