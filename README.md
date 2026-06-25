@@ -40,7 +40,9 @@ Currently a **Cloud Infrastructure Engineer at Tech Mahindra**, working on Azure
 | 🛡️ Quality Analyst — Security | Tech Mahindra | Tracfone–Verizon Vulnerability Remediation | Aug 2024 – Jun 2025 |
 | ⚙️ Site Reliability Engineer (DRI) | Tech Mahindra | Microsoft Nebula Score Cloud | Jul 2022 – Jul 2024 |
 | 🌐 Network Support Engineer | Tech Mahindra | Netgear — US, UK, AU, CA | Dec 2021 – May 2022 |
-| 💻 Technical Support Associate | Xavient Digital | TELUS Communications, Canada | Aug 2019 – Mar 2021 |
+| 💻 Technical Support Associate | Xavient Digital Software Solutions | TELUS Communications, Canada | Aug 2019 – Mar 2021 |
+| 🖥️ Technical Support Executive | HI3 Technologies Pvt. Ltd. | Hewlett Packard, India | Jan 2018 – Jun 2019 |
+| 📞 Customer Service Representative | Convergys India Pvt. Ltd. | AT&T, Dallas, Texas | May 2016 – Oct 2017 |
 
 ---
 
